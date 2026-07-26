@@ -1,22 +1,22 @@
 # SeaShooter
 
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=java&logoColor=white&style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge)
 
 ## About
 
-**SeaShooter** is a submarine-themed arcade game inspired by *Space Invaders*. Players control a submarine and battle squids and sharks in the deep sea using projectile-based combat. The game challenges players with waves of enemies and increasing difficulty over time.
+**SeaShooter** is a submarine-themed 2D arcade game inspired by Space Invaders. Built entirely in **Java** using AWT and Swing, players pilot a submarine and fire torpedoes at descending waves of squids and sharks, with enemy speed and count ramping up each wave.
 
 ## Features
 
-- **Smooth 2D Animation:** Built using Java AWT and Swing, with double buffering to ensure smooth gameplay.  
-- **Player Mechanics:** Responsive keyboard controls for moving the submarine and firing torpedoes.  
-- **Enemy Waves:** Enemies (squids and sharks) descend in waves with varied movement patterns.  
-- **Collision Detection:** Bullets and enemies interact with accurate hitboxes.  
-- **Difficulty Scaling:** Each wave increases in speed and number, keeping gameplay engaging.
+- Responsive keyboard controls for submarine movement and torpedo firing
+- Two enemy types — Squid and Shark — with distinct movement patterns
+- Wave-based progression that increases enemy count and speed over time
+- Polygon-based collision detection between projectiles and enemies
+- Double-buffered rendering via a custom Canvas class for smooth, flicker-free animation
+- Game state tracking with win/loss conditions and status display
+- Object-oriented architecture with reusable `Damageable` interface across enemy types
 
 ## Technology Stack
 
-- **Language:** Java  
-- **Graphics:** AWT, Swing  
-- **Architecture:** Object-oriented design with reusable game engine components  
-- **Rendering:** Custom Canvas class with frame buffering for performance
+- **Language**: Java
+- **Graphics**: Java AWT, Swing
