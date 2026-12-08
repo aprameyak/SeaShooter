@@ -1,22 +1,53 @@
 # SeaShooter
 
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge)
+A submarine-themed 2D arcade game in Java, inspired by Space Invaders.
 
-## About
+## Overview
 
-**SeaShooter** is a submarine-themed 2D arcade game inspired by Space Invaders. Built entirely in **Java** using AWT and Swing, players pilot a submarine and fire torpedoes at descending waves of squids and sharks, with enemy speed and count ramping up each wave.
+SeaShooter is a desktop game written in Java with AWT and Swing. You pilot a submarine and fire torpedoes at waves of squids and sharks, and each wave brings more and faster enemies.
 
 ## Features
 
-- Responsive keyboard controls for submarine movement and torpedo firing
-- Two enemy types — Squid and Shark — with distinct movement patterns
-- Wave-based progression that increases enemy count and speed over time
+- Keyboard controls for moving the submarine and firing torpedoes
+- Two enemy types, Squid and Shark, with different movement
+- Waves that raise the enemy count and speed
 - Polygon-based collision detection between projectiles and enemies
-- Double-buffered rendering via a custom Canvas class for smooth, flicker-free animation
-- Game state tracking with win/loss conditions and status display
-- Object-oriented architecture with reusable `Damageable` interface across enemy types
+- Double-buffered rendering for smooth animation
+- Win and loss conditions with a status display
 
-## Technology Stack
+## Tech Stack
 
-- **Language**: Java
-- **Graphics**: Java AWT, Swing
+- **Language:** Java
+- **Framework:** Java AWT and Swing
+- **Tools:** Eclipse project files
+
+## Architecture
+
+Everything is in the `game` package under `src/`. `SeaShooter` holds the main method and window, `Game` runs the loop, `Submarine`, `Squid`, `Shark` and `Projectile` are the actors, `Enemy` and the `Damageable` interface share behavior, and `Polygon`, `Point` and `GameStatus` support collisions and state.
+
+## Getting Started
+
+### Prerequisites
+
+- A JDK
+
+### Installation
+
+```sh
+git clone https://github.com/aprameyak/SeaShooter.git
+cd SeaShooter
+mkdir -p out
+javac -d out src/game/*.java
+```
+
+### Usage
+
+```sh
+java -cp out game.SeaShooter
+```
+
+The repository is also an Eclipse project (`.project`, `.classpath`).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
